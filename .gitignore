@@ -33,3 +33,10 @@ src/main/resources/application.properties
 
 ### VS Code ###
 .vscode/
+
+# Logs de build et plantages JVM
+hs_err_pid*.log
+replay_pid*.log
+build-log.txt
+build_output.txt
+*.class
